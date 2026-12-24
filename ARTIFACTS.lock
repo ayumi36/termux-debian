@@ -1,0 +1,20 @@
+# Artifact lock — hashes verified from downloaded successful GitHub Actions artifacts
+
+AnlandTermux-5.13.3-api29.apk
+sha256=a4ad2ef624852d4d138cf8d82ab8acefa5732aa4d820cb4b53455283e244f43d
+
+firefox_149.0+really148.0.2_aarch64.deb
+sha256=7bc2fb87378ec71501a568481fd7365b9554fdafdc16be24f8e5dc6f7a38f727
+
+mesa-for-android-container_26.1.0-devel-20260906_fd512_legacy_ion_debian_trixie_arm64.tar.gz
+sha256=2f6991d350f2bdaa04969cfc04ff03c00850481f0961bfd54cdfe3c6af2dfecf
+
+# Outer GitHub Actions ZIP digests
+AnlandTermux-5.13.3-api29-arm64-standard.zip
+sha256=97f92a055a0493f84e534ed11d29a0b79268a9d5ababeaa37773e978ef6158e6
+
+firefox-148-termux-x11-aarch64.zip
+sha256=d602aafbd8eed6d9aa15a66d3a6a477216520d6d79c87c3e30a354b3742b0e4d
+
+mesa-fd512-legacy-ion-debian13-arm64.zip
+sha256=eed29ad4bac10ec4f9ae74cc3fd28840b20866260cf1263608f8d9a4268ee4e7

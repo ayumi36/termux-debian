@@ -1,0 +1,50 @@
+termux-debian-xfce-android10-full/
+├── _release-assets
+│   ├── anland
+│   │   ├── AnlandTermux-5.13.3-api29.apk
+│   │   └── api29-verification.txt
+│   ├── firefox
+│   │   ├── firefox_149.0+really148.0.2_aarch64.deb
+│   │   └── SHA256SUMS.txt
+│   └── mesa
+│       ├── mesa-for-android-container_26.1.0-devel-20260906_fd512_legacy_ion_debian_trixie_arm64.tar.gz
+│       └── sha256sums.txt
+├── builds
+│   ├── anland-api29
+│   │   ├── api29-verification.txt
+│   │   ├── build-api29-apk.yml
+│   │   ├── CHANGED-FILES.md
+│   │   └── README.md
+│   ├── firefox148
+│   │   ├── build-firefox148.yml
+│   │   └── README.md
+│   └── mesa-fd512
+│       ├── build-fd512-debian13.yml
+│       ├── README.md
+│       └── TERMUX-NATIVE-EXPERIMENTAL.md
+├── dependencies
+│   ├── debian-core.txt
+│   ├── README.md
+│   └── termux-core.txt
+├── desktop
+│   └── Firefox-Native.desktop
+├── docs
+│   ├── anland.md
+│   ├── base-installation.md
+│   ├── codex-linux.md
+│   ├── firefox.md
+│   ├── mesa-kgsl.md
+│   └── troubleshooting.md
+├── scripts
+│   ├── debian
+│   │   ├── codex.sh
+│   │   └── firefox-native.sh
+│   ├── debian.sh
+│   ├── firefox-fd.sh
+│   └── stop-debian.sh
+├── tools
+│   └── export-current-state.sh
+├── .gitignore
+├── ARTIFACTS.lock
+├── README.md
+└── SOURCES.lock

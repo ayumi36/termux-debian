@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Firefox
+Comment=Launch Termux-native Firefox
+Exec=/home/akirou/firefox-native.sh
+Icon=firefox
+Terminal=false
+Categories=Network;WebBrowser;
+StartupNotify=true

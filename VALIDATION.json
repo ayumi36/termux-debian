@@ -1,0 +1,6 @@
+{
+  "anland_apk_sha256": "a4ad2ef624852d4d138cf8d82ab8acefa5732aa4d820cb4b53455283e244f43d",
+  "firefox_deb_sha256": "7bc2fb87378ec71501a568481fd7365b9554fdafdc16be24f8e5dc6f7a38f727",
+  "mesa_tar_sha256": "2f6991d350f2bdaa04969cfc04ff03c00850481f0961bfd54cdfe3c6af2dfecf",
+  "required_files_present": true
+}

@@ -1,0 +1,9 @@
+# Known core requirements; not an exact package lock.
+proot-distro
+pulseaudio
+dbus
+firefox
+
+# Termux:X11 must provide the `termux-x11` command and Android companion app.
+# The exact installed package/version should be captured with
+# tools/export-current-state.sh rather than guessed here.

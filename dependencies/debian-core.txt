@@ -1,0 +1,13 @@
+# Known core requirements; not an exact package lock.
+xfce4
+xfce4-terminal
+dbus-x11
+sudo
+git
+curl
+wget
+mesa-utils
+
+# ChatGPT/Codex Linux desktop package is installed separately from the
+# OpenAI apt repository already configured on the tested system.
+# Capture its exact installed version with tools/export-current-state.sh.
