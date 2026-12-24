@@ -7,7 +7,7 @@ Repo-ready source/configuration pack for an Android 10 ARM64 Termux + Debian 13
 
 ```text
 scripts/
-  debian.sh
+  debian-xfce.sh
   stop-debian.sh
   firefox-fd.sh
   debian/
@@ -73,9 +73,7 @@ To create an exact package/version dump from the real phone instead of guessing:
 
 Then archive the generated `package-state/` folder.
 
-## Note about debian.sh
+## Launcher
 
-The current GitHub copy had obvious line-joining/whitespace damage from manual
-paste. The version in this pack only normalizes those line breaks and adds the
-Termux Bash shebang; its startup logic is kept the same:
+`scripts/debian-xfce.sh` starts the desktop in this order:
 PulseAudio -> Termux:X11 -> Firefox FIFO bridge -> Debian/XFCE.

@@ -13,7 +13,7 @@ XFCE bridge:
 XFCE desktop entry
   -> /home/akirou/firefox-native.sh
   -> FIFO /data/data/com.termux/files/home/.ff-launch.pipe
-  -> bridge inside Termux debian.sh
+  -> bridge inside Termux debian-xfce.sh
   -> native Termux Firefox
 ```
 

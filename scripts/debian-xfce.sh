@@ -138,7 +138,7 @@ step "Preparing display server"
 
 export DISPLAY=:1
 
-if pgrep -f "termux-x11 :1" >/dev/null 2>&1; then
+if pgrep -f '^termux-x11 com\.termux\.x11 :1' >/dev/null 2>&1; then
     printf "  ${GREEN}✓${RESET} ${GRAY}Termux:X11 ${LAVENDER2}·${RESET} "
     printf "${WHITE}already running${RESET}\n"
 else

@@ -39,7 +39,7 @@ termux-debian-xfce-android10-full/
 │   ├── debian
 │   │   ├── codex.sh
 │   │   └── firefox-native.sh
-│   ├── debian.sh
+│   ├── debian-xfce.sh
 │   ├── firefox-fd.sh
 │   └── stop-debian.sh
 ├── tools
